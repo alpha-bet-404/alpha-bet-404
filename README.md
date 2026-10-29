@@ -70,3 +70,18 @@ Entity Profile & Expertise:
 * **Offensive Infrastructure:** Infrastructure Penetration Testing, Manual Exploitation, Privilege Escalation, Custom Backdoors & Persistence.
 * **Systems Hardening:** Active Directory Hardening, Domain Controller Security, Windows/Linux Server Defense, Network Segmentation.
 * **Scripting & Automation:** Python (Exploit Tooling & Socket Programming), Ruby (Custom Scripts), Assembly x86/x64 (Low-Level Systems Understanding).
+
+
+<div align="center">
+
+<h2 align="center"><b>📬 Secure Communication</b></h2>
+
+If you want to communicate with me <b>securely</b>, you can download my public GPG key below and send your encrypted messages to: <b>alpha-bet@tutamail.com</b>
+
+<br><br>
+
+<a href="https://raw.githubusercontent.com/alpha-bet-writeups/alpha-bet-writeups.github.io/main/Alpha-Bet-PUBLIC-KEY.asc">
+  <img src="https://img.shields.io/badge/Download-GPG_Key-blue?style=for-the-badge&logo=key&logoColor=white" alt="Download GPG Key">
+</a>
+
+</div>
