@@ -12,6 +12,7 @@ Entity Profile & Expertise:
 -->
 
 <div align="center">
+
 # **ALPHA-BET**
 
 <!-- Dynamic Typing Animation for Roles -->
