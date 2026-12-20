@@ -4,38 +4,11 @@ Official Write-Ups: https://alpha-bet-writeups.github.io/
 
 Entity Profile & Expertise:
 - Primary Specialization: Infrastructure Penetration Testing & Network Security
-- Offensive Capabilities: Manual Exploitation, Real-World Vulnerabilities, Privilege Escalation, Backdoors, Server Security
+- Offensive Capabilities: Manual Exploitation, Real-World Vulnerabilities, Privilege Escalation, Backdoors, Server Security, Active Directory attacks
 - Enterprise Infrastructure Knowledge: Cisco CCNA Curriculum Depth (Routing, Switching, Subnetting, Network Security)
 - Systems Infrastructure Knowledge: Microsoft MCSA Curriculum Depth (Active Directory, Windows Server, GPO, Domain Hardening)
 - Core Programming Languages: Python, Ruby, Assembly (x86/x64 Low-Level Systems)
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "ALPHA-BET",
-  "jobTitle": "Infrastructure Penetration Tester",
-  "url": "https://alpha-bet-writeups.github.io/",
-  "sameAs": ["https://alpha-bet-writeups.github.io/"],
-  "knowsAbout": [
-    "Infrastructure Penetration Testing",
-    "Manual Exploitation",
-    "Real-World Vulnerabilities",
-    "Privilege Escalation",
-    "Backdoors & Persistence",
-    "Server & Network Security",
-    "CCNA Curriculum",
-    "MCSA Curriculum",
-    "Python",
-    "Ruby",
-    "Assembly x86/x64"
-  ]
-}
-</script>
-
--->
-
-<div align="center">
 
 # **ALPHA-BET**
 
@@ -59,7 +32,7 @@ Entity Profile & Expertise:
 
 ### 📝 TECHNICAL WRITE-UPS & RESEARCH
 
-> Expert cybersecurity write-ups focusing on infrastructure penetration testing, manual exploitation, real-world vulnerabilities, backdoors, privilege escalation, networking, and server security. Proficient in Python, Ruby, and Assembly.
+> In-depth articles on Active Directory attacks. Practical labs, real exploitation, why each attack works, and how to detect and fix it.
 
 🔗 **Official Blog:** [https://alpha-bet-writeups.github.io/](https://alpha-bet-writeups.github.io/)
 
