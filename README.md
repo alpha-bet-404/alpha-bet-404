@@ -9,7 +9,9 @@ Entity Profile & Expertise:
 - Systems Infrastructure Knowledge: Microsoft MCSA Curriculum Depth (Active Directory, Windows Server, GPO, Domain Hardening)
 - Core Programming Languages: Python, Ruby, Assembly (x86/x64 Low-Level Systems)
 
+-->
 
+<div align="center">
 # **ALPHA-BET**
 
 <!-- Dynamic Typing Animation for Roles -->
