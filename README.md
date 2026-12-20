@@ -35,7 +35,7 @@ Entity Profile & Expertise:
 
 ### 📝 TECHNICAL WRITE-UPS & RESEARCH
 
-> In-depth articles on Active Directory attacks. Practical labs, real exploitation, why each attack works, and how to detect and fix it.
+> In-depth articles on Infrastructure Penetration Testing. Active Directory, Linux PrivEsc, and Network Attacks. Practical labs, why each attack works, and how to fix it.
 
 🔗 **Official Blog:** [https://alpha-bet-writeups.github.io/](https://alpha-bet-writeups.github.io/)
 
