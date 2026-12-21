@@ -24,12 +24,12 @@ Entity Profile & Expertise:
 
 ---
 ```text
-+-------------------------------------------------------+
-| ABOUT                                                 |
-| Infrastructure Penetration Tester & Security         |
-| Researcher: internal/external network assessments,    |
-| server security, and manual exploitation.             |
-+-------------------------------------------------------+
+::.  +----------------------------------------------------------+  .::
+<->  |                       [ ABOUT ]                          |  <->
+://  |  Infrastructure Penetration Tester & Security Researcher  |  \\:
+.:.  |   Internal/external network assessments, server security   |  .:.
+<->  |               and manual exploitation.                 |  <->
+'::  +----------------------------------------------------------+  ::'
 ```
 
 ### TECHNICAL WRITE-UPS & RESEARCH
