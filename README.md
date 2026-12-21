@@ -24,15 +24,10 @@ Entity Profile & Expertise:
 
 ---
 ```text
-        .---                                                                ---.
-    .-'                                                                         '-.
-   /   __  __  __                                                   __  __  __     \
-  /   /_/ /_/ /_/     :: [ INFRASTRUCTURE PENETRATION TESTER ]     \_\ \_\ \_\     \
- <                   :: [    SECURITY RESEARCHER & ANALYST   ]                      >
-  \   \ \ \ \ \                                                       / / / / /    /
-   \   '-' '-' '-'   Internal & external network assessments,        '-' '-' '-'  /
-    '-.              server security, and manual exploitation.                  .-'
-       '---                                                                 ---'
+ _____ __   _ _______  ______ _______       _____  _______ __   _ _______ _______ _______ _______
+   |   | \  | |______ |_____/ |_____|      |_____] |______ | \  |    |    |______ |______    |   
+ __|__ |  \_| |       |    \_ |     |      |       |______ |  \_|    |    |______ ______|    |   
+                                                                                                 
 ```
 
 ### TECHNICAL WRITE-UPS & RESEARCH
