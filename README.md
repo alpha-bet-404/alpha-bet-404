@@ -24,17 +24,15 @@ Entity Profile & Expertise:
 
 ---
 ```text
-                          .::. [ ABOUT ] .::.
-                     .-'  /               \  '-.
-                  .-'    /  ALPHA-BET //    \    '-.
-               .-'      /   Infra Pentester  \      '-.
-            .-'        /   & Security Research \        '-.
-          <-----------/-------------------------\----------->
-            '-.        \  Internal/External Net, /        .-'
-               '-.      \  Servers & Manual    /      .-'
-                  '-.    \   Exploitation     /    .-'
-                     '-.  \                  /  .-'
-                        '::. [ 0x00 - 0xFF ] .::'
+        .---                                                                ---.
+    .-'                                                                         '-.
+   /   __  __  __                                                   __  __  __     \
+  /   /_/ /_/ /_/     :: [ INFRASTRUCTURE PENETRATION TESTER ]     \_\ \_\ \_\     \
+ <                   :: [    SECURITY RESEARCHER & ANALYST   ]                      >
+  \   \ \ \ \ \                                                       / / / / /    /
+   \   '-' '-' '-'   Internal & external network assessments,        '-' '-' '-'  /
+    '-.              server security, and manual exploitation.                  .-'
+       '---                                                                 ---'
 ```
 
 ### TECHNICAL WRITE-UPS & RESEARCH
